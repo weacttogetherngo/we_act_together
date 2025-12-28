@@ -1,0 +1,107 @@
+{
+  "organization": {
+    "name": "We Act Together",
+    "tagline": "Uplift. Sustain. Empower."
+  },
+  "vision": "A just, inclusive, and sustainable world where every individual, regardless of their background, has the opportunity to live with dignity, access their rights, and thrive in harmony with the environment.",
+  "mission": "To empower underserved and marginalized communities through integrated, participatory, and scalable solutions across health, education, livelihood, environment, and social justice. \"We Act Together\" works from grassroots to global platforms connecting local voices with global change.",
+  "values": [
+    {
+      "title": "Equity & Inclusion",
+      "description": "We believe in a society where all individuals are valued and respected, regardless of caste, gender, class, ability, or identity."
+    },
+    {
+      "title": "Integrity & Transparency",
+      "description": "We commit to honest communication, ethical action, and accountability in all that we do."
+    },
+    {
+      "title": "Community First",
+      "description": "Our actions are guided by the needs and aspirations of the communities we serve."
+    },
+    {
+      "title": "Collaboration & Solidarity",
+      "description": "We believe collective action and partnerships are essential to sustainable change."
+    },
+    {
+      "title": "Innovation & Learning",
+      "description": "We embrace creative solutions, data-informed decisions, and continuous improvement."
+    },
+    {
+      "title": "Environmental Stewardship",
+      "description": "We promote ecological justice and advocate for climate-resilient and sustainable futures."
+    }
+  ],
+  "objectives": [
+    "To promote integrated rural and urban development through access to health, education, nutrition, livelihood, and social protection services.",
+    "To undertake initiatives for sustainable agriculture, organic farming, agroforestry, and farmer welfare.",
+    "To provide preventive and curative healthcare services, including maternal, child, and mental health, in underserved regions.",
+    "To enhance food and nutritional security for vulnerable communities through community kitchens, food distribution, and nutrition education.",
+    "To ensure inclusive and equitable quality education and lifelong learning opportunities, especially for girls, children with disabilities, and out-of-school youth.",
+    "To promote livelihood and skill development opportunities through entrepreneurship, vocational training, and employment facilitation.",
+    "To implement water, sanitation, and hygiene (WASH) programs for safe water access, toilet construction, and behavior change communication.",
+    "To advance digital literacy and bridge the digital divide through community ICT centers, mobile education vans, and digital capacity building.",
+    "To support migrants and urban poor through housing rights advocacy, legal aid, and access to social entitlements.",
+    "To promote gender justice, human rights, and social inclusion for marginalized communities including Dalits, Adivasis, LGBTQIA+, and persons with disabilities.",
+    "To address environmental challenges through renewable energy promotion, biodiversity conservation, waste management, and climate adaptation.",
+    "To respond to natural and human-made disasters through immediate relief, rehabilitation, and long-term recovery programs.",
+    "To promote cultural inclusion, indigenous knowledge, traditional arts, and community-based sports for youth development.",
+    "To strengthen grassroots institutions, community-based organizations, and local governance mechanisms.",
+    "To support animal welfare through rescue, rehabilitation, and awareness programs against cruelty and exploitation."
+  ],
+  "programs": [
+    {
+      "id": 1,
+      "title": "Health & Wellness",
+      "description": "Comprehensive healthcare services including maternal, child, and mental health programs in underserved regions.",
+      "icon": "health"
+    },
+    {
+      "id": 2,
+      "title": "Education & Learning",
+      "description": "Inclusive and equitable quality education for girls, children with disabilities, and out-of-school youth.",
+      "icon": "education"
+    },
+    {
+      "id": 3,
+      "title": "Livelihood & Skills",
+      "description": "Entrepreneurship, vocational training, and employment facilitation for sustainable livelihoods.",
+      "icon": "livelihood"
+    },
+    {
+      "id": 4,
+      "title": "Agriculture & Environment",
+      "description": "Sustainable agriculture, organic farming, renewable energy, and climate adaptation initiatives.",
+      "icon": "agriculture"
+    },
+    {
+      "id": 5,
+      "title": "WASH Programs",
+      "description": "Water, sanitation, and hygiene programs for safe water access and improved community health.",
+      "icon": "wash"
+    },
+    {
+      "id": 6,
+      "title": "Digital Literacy",
+      "description": "Bridging the digital divide through community ICT centers and digital capacity building.",
+      "icon": "digital"
+    },
+    {
+      "id": 7,
+      "title": "Social Justice",
+      "description": "Gender justice, human rights, and social inclusion for marginalized communities.",
+      "icon": "justice"
+    },
+    {
+      "id": 8,
+      "title": "Disaster Response",
+      "description": "Immediate relief, rehabilitation, and long-term recovery programs for disaster-affected communities.",
+      "icon": "disaster"
+    }
+  ],
+  "contact": {
+    "email": "weacttogetherngo@gmail.com",
+    "phone": "+91-XXXXXXXXXX",
+    "address": "Tuljapur,Shirajgaon korde,Chandure railway,Pin 444904,Amravati, Maharastra, India"
+  }
+}
+

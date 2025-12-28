@@ -1,0 +1,31 @@
+
+{
+  "logo": "/images/logo.png",
+  "hero": {
+    "main": "/images/hero-main.jpg",
+    "alt": "Community working together"
+  },
+  "programs": {
+    "health": "/images/programs/health.jpg",
+    "education": "/images/programs/education.jpg",
+    "livelihood": "/images/programs/livelihood.jpg",
+    "agriculture": "/images/programs/agriculture.jpg",
+    "wash": "/images/programs/wash.jpg",
+    "digital": "/images/programs/digital.jpg",
+    "justice": "/images/programs/justice.jpg",
+    "disaster": "/images/programs/disaster.jpg"
+  },
+  "gallery": [
+    "/images/gallery/img1.jpg",
+    "/images/gallery/img2.jpg",
+    "/images/gallery/img3.jpg",
+    "/images/gallery/img4.jpg",
+    "/images/gallery/img5.jpg",
+    "/images/gallery/img6.jpg"
+  ],
+  "backgrounds": {
+    "pattern": "/images/backgrounds/pattern.svg",
+    "gradient": "/images/backgrounds/gradient.svg"
+  }
+}
+
