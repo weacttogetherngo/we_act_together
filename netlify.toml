@@ -1,0 +1,12 @@
+# Netlify Configuration
+# This file helps Netlify automatically detect build settings
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
